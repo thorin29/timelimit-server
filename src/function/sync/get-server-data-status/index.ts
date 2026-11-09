@@ -66,7 +66,7 @@ export const generateServerDataStatus = async ({
       familyEntry.hasFullVersion ? parseInt(familyEntry.fullVersionUntil, 10) : 0
     ),
     message,
-    apiLevel: 9
+    apiLevel: 10
   }
 
   if (familyEntry.deviceListVersion !== clientStatus.devices) {
